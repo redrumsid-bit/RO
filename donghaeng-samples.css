@@ -1,10 +1,20 @@
-.preview img.donghaeng-cover{display:block;width:100%;height:100%;object-fit:contain;max-width:none;background:#f1f6f4;transform:none}
-.donghaeng-samples{display:grid;grid-template-columns:1fr 1fr 1.65fr;gap:24px;align-items:start}
+.preview img.donghaeng-cover{display:block;width:100%;height:100%;object-fit:contain;max-width:none;background:#fffbf4;transform:none}
+.donghaeng-samples{display:grid;grid-template-columns:1fr 1fr 1.28fr;gap:24px;align-items:start}
 .donghaeng-samples figure{margin:0;min-width:0}
-.donghaeng-samples figure>a{display:flex;align-items:center;justify-content:center;background:#f5f7f4;border-radius:16px;overflow:hidden;height:420px}
+.donghaeng-samples figure>a{display:flex;align-items:center;justify-content:center;background:#fffbf4;border-radius:16px;overflow:hidden;height:420px}
 .donghaeng-samples img{display:block;max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain}
 .donghaeng-samples figcaption{padding:20px 0 0}
 .donghaeng-samples h3{font-size:20px;margin:0 0 8px}
 .donghaeng-samples p{font-size:16px;line-height:1.7;margin:0}
 .donghaeng-samples a:focus-visible{outline:3px solid #73b6ff;outline-offset:5px}
 @media(max-width:760px){.donghaeng-samples{grid-template-columns:1fr 1fr;gap:28px 16px}.donghaeng-samples figure>a{height:auto;min-height:0}.donghaeng-samples img{width:100%;height:auto}.donghaeng-samples .sharing-sample{grid-column:1/-1}.donghaeng-samples h3{font-size:18px}.donghaeng-samples p{font-size:15px}}
+
+.dh-project {display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.dh-project img {border-radius:12px}
+.dh-guides nav {display:flex;gap:14px;flex-wrap:wrap}
+.dh-guides nav a {font-size:16px;display:inline-flex;align-items:center;padding:15px 19px;min-height:48px;border-radius:9px;background:#fffbf4;color:#152b43;font-weight:700;line-height:1.55;text-decoration:none}
+.dh-guides nav a:first-child {background:#ffc437}
+.dh-guides nav a:is(:hover,:focus-visible){text-decoration:underline;text-underline-offset:4px}
+.dh-guides nav a:focus-visible {outline:3px solid #73b6ff;outline-offset:4px}
+.donghaeng-samples figure>a {background:#fffbf4}
+@media(max-width:560px){.dh-guides nav a{width:100%;justify-content:center}.dh-guides nav{gap:10px}.dh-project{gap:9px}}
